@@ -1,0 +1,35 @@
+{
+  "name": "libaddr7seg",
+  "description": "A library for driving 7 segment displays made from addressable LEDs.",
+  "keywords": "led,addressable,seven,segment,display",
+  "authors": [
+    {
+      "name": "Taira",
+      "url": "https://github.com/tairabiteru",
+      "maintainer": true
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tairabiteru/libaddr7seg.git"
+  },
+  "version": "0.1.0",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/tairabiteru/libaddr7seg",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "addr7seg.h",
+  "export": {
+    "exclude": [
+      ".*",
+      "test",
+      "platformio.ini",
+      "**/*.exe",
+      "compile_commands.json"
+    ]
+  },
+  "build": {
+    "srcFilter": ["-<**/*.cpp>", "+<*.h>"],
+    "libArchive": true
+  }
+}
